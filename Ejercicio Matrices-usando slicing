@@ -1,0 +1,15 @@
+matriz = [
+    [1, 1, 1, 1],
+    [2, 2, 2, 7],
+    [3, 3, 3, 9],
+    [4, 4, 4, 13],
+]
+
+# completa el ejercicio aqui:
+for fila in matriz:
+    # fila[:3] => los 3 primeros elementos
+    # fila[3:4] = [...] => asignación por slicing (reemplaza SOLO el 4º elemento sin cambiar la longitud)
+    fila[3:4] = [sum(fila[:3])]
+
+# (opcional) ver el resultado:
+print(matriz)
